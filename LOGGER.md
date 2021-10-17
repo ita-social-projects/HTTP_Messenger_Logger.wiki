@@ -1,6 +1,3 @@
-# LOGGER
-
-
 ## Log levels
 
 There are 4 log levels: 
@@ -80,5 +77,7 @@ LOG_FATAL("your message");
 ---
 
 
-# Thanks for using this Logger instead of "std::cout", we highly appreciate this!
-#### ... but if you don't 😡, you better change RIGHT NOW!!
+# Final words..
+
+If you are using this Logger instead of "std::cout", THANK YOU we highly appreciate this! 😁<br>
+.. but if you are not 🤨, you better change it RIGHT NOW!! 😡
